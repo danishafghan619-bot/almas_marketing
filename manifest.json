@@ -1,0 +1,14 @@
+
+{
+  "name": "ALMAS MARKET 2027",
+  "short_name": "ALMAS MARKET",
+  "description": "ALMAS MARKET Offline Shopping App",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07140f",
+  "theme_color": "#07140f",
+  "lang": "ps",
+  "dir": "rtl"
+}
